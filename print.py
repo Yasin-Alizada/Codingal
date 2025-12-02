@@ -1,3 +1,8 @@
 print("My name is Yasin.")
 print("I love playing soccer.")
 print("The result of 3 + 5:", 3+5)
+print("welcome to the world of programming.")
+print(4)
+print("Hello python \n")
+print("Hello", 6)
+print("Welcome to", end ="*")
